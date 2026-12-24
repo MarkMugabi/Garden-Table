@@ -1,0 +1,240 @@
+h1 {
+        color: darkgreen;
+        font-size: 36px;
+        text-align: center;
+    }
+
+.hero p {
+    color: #444444;
+}
+
+body {
+    background-color: lightyellow;
+    font-size: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: darkgreen;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    background-color: #dcd3c2;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.menu-button {
+    display: block;
+    width: fit-content;
+    margin: 25px auto 0;
+    background-color: darkgreen;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 12px 24px;
+}
+
+.menu-button:hover {
+    background-color: #355e35;
+}
+
+.hero img{
+    width: 100%;
+    max-width: 1500px;
+    height: 720px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.our-story {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.our-story h2 {
+   font-size: 30px;
+   color: darkgreen;
+   margin-bottom: 20px;
+}
+
+.our-story p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.menu {
+    padding: 60px 20px;
+    text-align:center;
+}
+
+.menu-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    
+}
+
+.menu-item {
+    background-color: white;
+    padding:  20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.menu h2 {
+    color: darkgreen;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.menu-item h3 {
+    color: darkgreen;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.menu-item p{
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+ .menu-item .price {
+    color: darkgreen;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 12px;    
+}
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #e8e1d5;
+}
+
+.contact h2 {
+    color: darkgreen;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.contact a {
+    color: darkgreen;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #8b6914;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .menu-container {
+            flex-direction: column;
+            align-items: center;
+    }
+    .hero img {
+        height: 350px;
+    }
+    .hero {
+        padding: 35px 15px;
+    }  
+    
+    .our-story,
+    .menu,
+    .contact {
+        padding: 35px 15px;
+    }
+    }
+
+.order-button {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 0;
+    background-color: darkgreen;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-size: 18px;
+}
+.order-button:hover {
+    background-color: #355e35;
+}
+
+@media (min-width: 900px) {
+    nav{
+        padding: 25px 20px;
+        gap: 40px;
+    }
+    nav a {
+        font-size: 25px;
+    }
+    h1 {
+        font-size: 46px;
+    }
+    .our-story h2,
+    .menu h2,
+    .contact h2 {
+        font-size: 38px;
+    }
+    .menu h3 {
+        font-size: 26px;
+    }
+    .menu > p,
+    .hero > p,
+    .our-story p,
+    .contact p { 
+        font-size: 25px;
+    }
+    .menu-item h3 {
+        font-size: 26px;
+    }
+    .menu-item p {
+        font-size: 20px;
+    }
+    .menu-item .price {
+        font-size: 23px;    
+    }
+    .menu-button {
+        font-size: 25px;
+    }
+    .order-button {
+        font-size: 20px;
+    }
+}
+
